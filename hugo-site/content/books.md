@@ -33,6 +33,8 @@ aliases: ["/books.html"]
   <!-- <li> <a href="https://www.amazon.com/"style="color:var(--book-green);">NAME</a> </li> --> <!-- phenomenal -->
   <!-- <li> <a href="https://www.amazon.com/"style="color:var(--book-blue);">NAME</a> </li> --> <!-- great -->
   <!-- <li> <a href="https://www.amazon.com/"style="color:var(--book-gray);">NAME</a> </li> --> <!-- other -->
+  <li> <a href="https://www.amazon.com/s?k=Growing+Up+Russell+Baker"style="color:var(--book-gray);">Growing Up</a> </li>
+  <li> <a href="https://www.amazon.com/Non-Designers-Design-Book-4th/dp/0133966151"style="color:var(--book-blue);">The Non-Designer's Design Book</a> </li>
   <li> <a style="color:var(--book-gray);">The Shadow Puppet (Inspector Maigret, 12)</a> </li>
   <li> <a href="https://www.amazon.com/dp/0190078944"style="color:var(--book-blue);">The World for Sale</a> </li>
   <li> <a href="https://www.amazon.com/dp/1598534971"style="color:var(--book-gray);">String Theory</a> </li>
