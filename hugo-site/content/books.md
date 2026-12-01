@@ -80,7 +80,7 @@ aliases: ["/books.html"]
   <li> <a href="https://www.amazon.com/King-Warrior-Magician-Lover-Rediscovering/dp/0062506064"style="color:var(--book-gray);">King, Warrior, Magician, Lover</a> </li>
   <li> <a href="https://www.amazon.com/Visual-Display-Quantitative-Information/dp/0961392142"style="color:var(--book-blue);">The Visual Display of Quantitative Information</a> </li>
   <li> <a href="https://www.amazon.com/Hillbilly-Elegy-Memoir-Family-Culture/dp/0062300547"style="color:var(--book-gray);">Hillbilly Elegy</a> </li>
-  <li> <a href="https://www.amazon.com/High-Output-Management-Andrew-Grove/dp/0679762884"style="color:var(--book-gray);">High Output Management</a> </li>
+  <li> <a href="https://www.amazon.com/High-Output-Management-Andrew-Grove/dp/0679762884"style="color:var(--book-blue);">High Output Management</a> </li>
   <li> <a href="https://www.amazon.com/Disappearance-Rituals-Topology-Present/dp/1509542760"style="color:var(--book-gray);">The Disappearance of Rituals</a> </li>
   <li> <a href="https://www.amazon.com/Apprentice-Genius-Making-Scientific-Dynasty/dp/0801847575"style="color:var(--book-gray);">Apprentice to Genius</a> </li>
   <li> <a href="https://www.amazon.com/Six-Days-War-Making-Modern/dp/0345461924"style="color:var(--book-gray);">Six Days of War</a> </li>
